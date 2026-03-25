@@ -1,0 +1,4 @@
+com\example\skill8\controller\ProductController.class
+com\example\skill8\repository\ProductRepository.class
+com\example\skill8\model\Product.class
+com\example\skill8\Skill8Application.class
